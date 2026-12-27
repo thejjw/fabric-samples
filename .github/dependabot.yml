@@ -1,0 +1,161 @@
+version: 2
+updates:
+  - package-ecosystem: docker
+    directories:
+      - /asset-transfer-basic/chaincode-external
+      - /asset-transfer-basic/chaincode-java
+      - /asset-transfer-basic/chaincode-typescript
+      - /asset-transfer-basic/rest-api-typescript
+      - /chaincode/fabcar/go
+      - /full-stack-asset-transfer-guide/applications/frontend
+      - /full-stack-asset-transfer-guide/applications/rest-api
+      - /full-stack-asset-transfer-guide/contracts/asset-transfer-typescript
+      - /token-erc-20/chaincode-java
+      - /token-erc-721/chaincode-java
+    schedule:
+      interval: weekly
+    groups:
+      dependencies:
+        patterns:
+          - '*'
+  - package-ecosystem: docker-compose
+    directories:
+      - /asset-transfer-basic/rest-api-typescript
+      - /commercial-paper/organization/digibank/configuration/cli
+      - /commercial-paper/organization/magnetocorp/configuration/cli
+      - /interest_rate_swaps/network
+      - /test-network/prometheus-grafana
+    schedule:
+      interval: weekly
+    groups:
+      dependencies:
+        patterns:
+          - '*'
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      dependencies:
+        patterns:
+          - '*'
+  - package-ecosystem: gomod
+    directories:
+      - /asset-transfer-abac/chaincode-go
+      - /asset-transfer-basic/application-gateway-go
+      - /asset-transfer-basic/application-go
+      - /asset-transfer-basic/chaincode-external
+      - /asset-transfer-basic/chaincode-go
+      - /asset-transfer-basic/rest-api-go
+      - /asset-transfer-events/application-gateway-go
+      - /asset-transfer-ledger-queries/chaincode-go
+      - /asset-transfer-private-data/chaincode-go
+      - /asset-transfer-secured-agreement/chaincode-go
+      - /auction-dutch/chaincode-go
+      - /auction-dutch/chaincode-go-auditor
+      - /auction-simple/chaincode-go
+      - /chaincode/abstore/go
+      - /chaincode/fabcar/go
+      - /chaincode/marbles02/go
+      - /chaincode/marbles02_private/go
+      - /chaincode/sacc
+      - /commercial-paper/organization/digibank/contract-go
+      - /commercial-paper/organization/magnetocorp/contract-go
+      - /fabcar/go
+      - /hardware-security-module/application-go
+      - /high-throughput/application-go
+      - /high-throughput/chaincode-go
+      - /interest_rate_swaps/chaincode
+      - /token-erc-1155/chaincode-go
+      - /token-erc-20/chaincode-go
+      - /token-erc-721/chaincode-go
+      - /token-utxo/chaincode-go
+    schedule:
+      interval: weekly
+    groups:
+      dependencies:
+        patterns:
+          - '*'
+  - package-ecosystem: gradle
+    directories:
+      - /asset-transfer-basic/application-gateway-java
+      - /asset-transfer-basic/application-java
+      - /asset-transfer-basic/chaincode-java
+      - /asset-transfer-events/application-gateway-java
+      - /asset-transfer-events/chaincode-java
+      - /asset-transfer-ledger-queries/application-java
+      - /asset-transfer-private-data/chaincode-java
+      - /asset-transfer-sbe/chaincode-java
+      - /chaincode/abstore/java
+      - /chaincode/fabcar/java
+      - /commercial-paper/organization/digibank/contract-java
+      - /commercial-paper/organization/magnetocorp/contract-java
+      - /off_chain_data/application-java
+      - /token-erc-20/chaincode-java
+      - /token-erc-721/chaincode-java
+    schedule:
+      interval: weekly
+    groups:
+      dependencies:
+        patterns:
+          - '*'
+  - package-ecosystem: maven
+    directories:
+      - /commercial-paper/organization/digibank/application-java
+      - /commercial-paper/organization/magnetocorp/application-java
+      - /fabcar/java
+    schedule:
+      interval: weekly
+    groups:
+      dependencies:
+        patterns:
+          - '*'
+  - package-ecosystem: npm
+    directories:
+      - /asset-transfer-basic/application-gateway-typescript
+      - /asset-transfer-basic/application-javascript
+      - /asset-transfer-basic/application-typescript
+      - /asset-transfer-basic/application-typescript-hsm
+      - /asset-transfer-basic/chaincode-javascript
+      - /asset-transfer-basic/chaincode-typescript
+      - /asset-transfer-basic/rest-api-typescript
+      - /asset-transfer-events/application-gateway-typescript
+      - /asset-transfer-events/application-javascript
+      - /asset-transfer-events/chaincode-javascript
+      - /asset-transfer-ledger-queries/application-javascript
+      - /asset-transfer-ledger-queries/chaincode-javascript
+      - /asset-transfer-private-data/application-gateway-typescript
+      - /asset-transfer-private-data/application-javascript
+      - /asset-transfer-sbe/application-javascript
+      - /asset-transfer-sbe/chaincode-typescript
+      - /asset-transfer-secured-agreement/application-gateway-typescript
+      - /asset-transfer-secured-agreement/application-javascript
+      - /auction-dutch/application-javascript
+      - /auction-simple/application-javascript
+      - /chaincode/abstore/javascript
+      - /chaincode/fabcar/javascript
+      - /chaincode/fabcar/typescript
+      - /chaincode/marbles02/javascript
+      - /commercial-paper/organization/digibank/application
+      - /commercial-paper/organization/digibank/contract
+      - /commercial-paper/organization/magnetocorp/application
+      - /commercial-paper/organization/magnetocorp/contract
+      - /fabcar/javascript
+      - /fabcar/typescript
+      - /full-stack-asset-transfer-guide/applications/conga-cards
+      - /full-stack-asset-transfer-guide/applications/frontend
+      - /full-stack-asset-transfer-guide/applications/ping-chaincode
+      - /full-stack-asset-transfer-guide/applications/rest-api
+      - /full-stack-asset-transfer-guide/applications/trader-typescript
+      - /full-stack-asset-transfer-guide/contracts/asset-transfer-typescript
+      - /hardware-security-module/application-typescript
+      - /off_chain_data/application-typescript
+      - /off_chain_data/legacy-application-javascript
+      - /token-erc-20/chaincode-javascript
+      - /token-erc-721/chaincode-javascript
+    schedule:
+      interval: weekly
+    groups:
+      dependencies:
+        patterns:
+          - '*'
