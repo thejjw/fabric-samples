@@ -17,9 +17,9 @@
     "author": "",
     "license": "Apache-2.0",
     "dependencies": {
-        "@grpc/grpc-js": "~1.7.2",
+        "@grpc/grpc-js": "~1.14.7",
         "@hyperledger/fabric-gateway": "^1.1.1",
-        "jsrsasign": "^10.3.0"
+        "jsrsasign": "^11.1.5"
     },
     "devDependencies": {
         "@tsconfig/node14": "^1.0.1",
